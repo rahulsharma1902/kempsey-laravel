@@ -18,7 +18,7 @@ class FaqContentSeeder extends Seeder
             'heading' => 'FAQ\'S',
             'sub_heading' => 'KEMPSEY OUTDOORS',
             'content_heading' => 'Frequently Asked Questions',
-            'banner_image_url' => 'https://sagmetic.site/2023/laravel/kempsey/public/faq_images/banner_image_url_1725531007.png',
+            'banner_image_url' => 'https://sagmetic.tech/2023/laravel/kempsey/public/faq_images/banner_image_url_1725531007.png',
             'created_at' => now(),
             'updated_at' => now(),
         ]);

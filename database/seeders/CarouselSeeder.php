@@ -19,7 +19,7 @@ class CarouselSeeder extends Seeder
                 'text' => 'Discover the latest collection of Kempsey Outdoors',
                 'button_text' => 'SHOP NOW',
                 'button_link' => '/',
-                'image' => 'https://sagmetic.site/2023/laravel/kempsey/public/carousel_images/crousel1.png',
+                'image' => 'https://sagmetic.tech/2023/laravel/kempsey/public/carousel_images/crousel1.png',
                 'position' => 1
             ],
             [
@@ -28,7 +28,7 @@ class CarouselSeeder extends Seeder
                 'text' => 'Discover the latest collection of Kempsey Outdoors',
                 'button_text' => 'SHOP NOW',
                 'button_link' => '/',
-                'image' => 'https://sagmetic.site/2023/laravel/kempsey/public/carousel_images/crousel2.png',
+                'image' => 'https://sagmetic.tech/2023/laravel/kempsey/public/carousel_images/crousel2.png',
                 'position' => 2
             ]
             // Add more slides as needed

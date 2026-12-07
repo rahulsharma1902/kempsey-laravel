@@ -19,7 +19,7 @@ class ContactUsContentSeeder extends Seeder
             'sub_heading' => 'KEMPSEY OUTDOORS',
             'content_heading' => 'Let’s See How We Can Help You!',
             'content_sub_heading' => 'To speak about how I can help capture your essence in film, get in touch.',
-            'banner_image_url' => 'https://sagmetic.site/2023/laravel/kempsey/public/faq_images/banner_image_url_1725533396.png',
+            'banner_image_url' => 'https://sagmetic.tech/2023/laravel/kempsey/public/faq_images/banner_image_url_1725533396.png',
             'created_at' => now(),
             'updated_at' => now(),
         ]);
